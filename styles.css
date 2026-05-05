@@ -1,0 +1,73 @@
+body{
+    margin: 0;
+}
+.container{
+    background: url(background.jpg);
+    background-size: cover;
+    background-color: black;
+    height: 600px;
+    width: 100%;
+}
+.container div{
+    position: absolute;
+    font-size: 100px;
+    color: rgb(255, 255, 255);
+    text-shadow: 0px 0px 25px rgb(172, 215, 255);
+
+}
+.container div:nth-child(1){
+    left:3%;
+    animation: animasi 8s infinite linear;
+}
+.container div:nth-child(2){
+    left:9%;
+    animation: animasi 3s infinite linear;
+}
+.container div:nth-child(3){
+    left:18%;
+    animation: animasi 5s infinite linear;
+}
+.container div:nth-child(4){
+    left:27%;
+    animation: animasi 7s infinite linear;
+}
+.container div:nth-child(5){
+    left:36%;
+    animation: animasi 6s infinite linear;
+}
+.container div:nth-child(6){
+    left:45%;
+    animation: animasi 4s infinite linear;
+}
+.container div:nth-child(7){
+    left:54%;
+    animation: animasi 3s infinite linear;
+}
+.container div:nth-child(8){
+    left:63%;
+    animation: animasi 7s infinite linear;
+}
+.container div:nth-child(9){
+    left:72%;
+    animation: animasi 4s infinite linear;
+}
+.container div:nth-child(10){
+    left:81%;
+    animation: animasi 5s infinite linear;
+}
+.container div:nth-child(11){
+    left:88%;
+    animation: animasi 8s infinite linear;
+}
+.container div:nth-child(12){
+    left:95%;
+    animation: animasi 6s infinite linear;
+}
+@keyframes animasi {
+    0%{
+        transform: translateY(0px) scale(60%) rotate(0deg);
+    }
+    100%{
+        transform: translateY(500px) scale(20%) rotate(360deg);
+    }
+}
